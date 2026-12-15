@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="A7 City GTA VI Launcher Banner">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0719">
+        <animate attributeName="stop-color" values="#0d0719;#1a0a30;#0d0719" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="48%" stop-color="#2a1048">
+        <animate attributeName="stop-color" values="#2a1048;#42145e;#2a1048" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#140924">
+        <animate attributeName="stop-color" values="#140924;#2b0f3f;#140924" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="viceBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="30%" stop-color="#ff5e96"/>
+      <stop offset="65%" stop-color="#ff9955"/>
+      <stop offset="85%" stop-color="#ffbe5c"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe184"/>
+      <stop offset="48%" stop-color="#ff9452"/>
+      <stop offset="100%" stop-color="#ff4d8d"/>
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffbe5c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="216" rx="22"/>
+    </clipPath>
+
+    <clipPath id="sunSlices">
+      <rect x="520" y="28" width="160" height="58"/>
+      <rect x="520" y="90" width="160" height="10"/>
+      <rect x="520" y="105" width="160" height="8"/>
+      <rect x="520" y="118" width="160" height="6"/>
+      <rect x="520" y="129" width="160" height="5"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Twilight sky -->
+    <rect width="1200" height="220" fill="url(#sky)"/>
+
+    <!-- Ambient sunset aura -->
+    <ellipse cx="600" cy="135" rx="440" ry="110" fill="#ff5e96" opacity="0.16">
+      <animate attributeName="opacity" values="0.13;0.24;0.13" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="220" cy="40" rx="280" ry="90" fill="#a855f7" opacity="0.14"/>
+    <ellipse cx="980" cy="180" rx="300" ry="90" fill="#ff9955" opacity="0.14"/>
+
+    <!-- Twinkling stars -->
+    <g fill="#fde6ff">
+      <circle cx="110" cy="42" r="1.7"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="240" cy="64" r="1.4"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="370" cy="34" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.3s" repeatCount="indefinite"/></circle>
+      <circle cx="835" cy="36" r="1.7"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="960" cy="58" r="1.5"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1085" cy="40" r="1.9"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.6s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Retro Vice Sunset Sun -->
+    <g clip-path="url(#sunSlices)" opacity="0.72">
+      <circle cx="600" cy="108" r="66" fill="url(#sunGrad)">
+        <animate attributeName="r" values="65;68;65" dur="6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Perspective Twilight Grid -->
+    <g stroke="#d8b4fe" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="154" x2="1200" y2="154"/>
+      <line x1="0" y1="170" x2="1200" y2="170"/>
+      <line x1="0" y1="190" x2="1200" y2="190"/>
+      <line x1="0" y1="214" x2="1200" y2="214"/>
+      <line x1="600" y1="154" x2="600" y2="220"/>
+      <line x1="510" y1="154" x2="430" y2="220"/>
+      <line x1="420" y1="154" x2="260" y2="220"/>
+      <line x1="330" y1="154" x2="90" y2="220"/>
+      <line x1="240" y1="154" x2="-80" y2="220"/>
+      <line x1="690" y1="154" x2="770" y2="220"/>
+      <line x1="780" y1="154" x2="940" y2="220"/>
+      <line x1="870" y1="154" x2="1110" y2="220"/>
+      <line x1="960" y1="154" x2="1280" y2="220"/>
+    </g>
+
+    <!-- Animated light sweep -->
+    <rect x="-360" y="0" width="360" height="220" fill="url(#sweep)" transform="skewX(-22)">
+      <animate attributeName="x" from="-420" to="1520" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Title Typography -->
+    <text x="600" y="100" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-size="56" letter-spacing="8" fill="#faf5ff" filter="url(#glow)">
+      A7 <tspan fill="#ffbe5c">CITY</tspan>
+    </text>
+
+    <!-- Glowing neon horizon bar -->
+    <rect x="330" y="118" width="540" height="4" rx="2" fill="url(#viceBeam)" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="3s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated subtitle -->
+    <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="4.2" fill="#f3e8ff">
+      GTA VI LAUNCHER  •  VICE SUNSET EDITION  •  WINDOWS x64
+    </text>
+
+    <!-- Floating animated status pills -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="1.2">
+      <rect x="295" y="172" width="186" height="28" rx="14" fill="#1b112f" fill-opacity="0.88" stroke="#ff5e96" stroke-opacity="0.55"/>
+      <circle cx="315" cy="186" r="4" fill="#ff5e96"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="396" y="190" text-anchor="middle" fill="#ffd4e5">RUST + WEBVIEW2</text>
+
+      <rect x="507" y="172" width="186" height="28" rx="14" fill="#1b112f" fill-opacity="0.88" stroke="#ffbe5c" stroke-opacity="0.55"/>
+      <circle cx="527" cy="186" r="4" fill="#ffbe5c"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="608" y="190" text-anchor="middle" fill="#ffebb8">AUTO-UPDATE SHA-256</text>
+
+      <rect x="719" y="172" width="186" height="28" rx="14" fill="#1b112f" fill-opacity="0.88" stroke="#5eead4" stroke-opacity="0.55"/>
+      <circle cx="739" cy="186" r="4" fill="#5eead4"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="820" y="190" text-anchor="middle" fill="#c9fff7">CUSTOM DARK TRAY</text>
+    </g>
+  </g>
+
+  <!-- Outer neon gradient border -->
+  <rect x="2" y="2" width="1196" height="216" rx="22" fill="none" stroke="url(#viceBeam)" stroke-width="2.5" stroke-opacity="0.72"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 66" width="420" height="66" role="img" aria-label="Tải ngay A7City.exe">
+  <defs>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d8d">
+        <animate attributeName="stop-color" values="#ff4d8d;#ff6ea4;#ff4d8d" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#ff8a52">
+        <animate attributeName="stop-color" values="#ff8a52;#ffaa55;#ff8a52" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ffbe5c"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="btnClip">
+      <rect x="4" y="4" width="412" height="58" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#btnClip)">
+    <rect x="4" y="4" width="412" height="58" rx="16" fill="url(#ctaGrad)"/>
+    <rect x="-120" y="0" width="110" height="66" fill="url(#shine)" transform="skewX(-22)">
+      <animate attributeName="x" from="-140" to="520" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="4" y="4" width="412" height="58" rx="16" fill="none" stroke="#ffe4b5" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Animated download arrow icon -->
+  <g transform="translate(38, 20)" fill="none" stroke="#150821" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2v13m0 0l-5-5m5 5l5-5">
+      <animateTransform attributeName="transform" type="translate" values="0 -2;0 2;0 -2" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M4 21h16"/>
+  </g>
+
+  <text x="228" y="31" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-size="16" letter-spacing="1.2" fill="#150821">
+    TẢI NGAY A7CITY.EXE
+  </text>
+  <text x="228" y="49" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.8" fill="#2d103f">
+    WINDOWS 10 / 11 x64  •  PORTABLE  •  MIỄN PHÍ
+  </text>
+</svg>
