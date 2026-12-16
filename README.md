@@ -10,7 +10,7 @@
 
 <p>
   <strong>Trình khởi chạy Windows x64 phong cách Vice City Sunset của cộng đồng A7 City × GTA6Vietnam</strong><br />
-  <sub>Quản lý bản Port siêu mượt • Tinh chỉnh Đồ họa &amp; Điều khiển an toàn • Khay hệ thống nền tối • Tự động cập nhật SHA-256</sub>
+  <sub>Quản lý bản Port siêu mượt • Tinh chỉnh Đồ họa &amp; Điều khiển an toàn • Khay hệ thống nền tối • Tự động cập nhật thông minh</sub>
 </p>
 
 <br />
@@ -29,15 +29,15 @@
 
 <br /><br />
 
-<a href="https://gta6vietnam.com">
-  <img src="https://img.shields.io/badge/🌐%20WEBSITE-gta6vietnam.com-ffbe5c?style=for-the-badge&labelColor=1b112f" height="36" alt="Website GTA6Vietnam" />
+<a href="https://gta6vietnam.com/launcher/">
+  <img src="https://img.shields.io/badge/🌐%20TRANG%20CHÍNH%20THỨC-gta6vietnam.com/launcher-ffbe5c?style=for-the-badge&labelColor=1b112f" height="36" alt="Trang phát hành GTA6Vietnam" />
 </a>
 &nbsp;
 <a href="https://discord.gg/a7city">
   <img src="https://img.shields.io/badge/💬%20DISCORD%20A7%20CITY-Tham%20gia%20hỗ%20trợ-5865F2?style=for-the-badge&labelColor=1b112f&logo=discord&logoColor=white" height="36" alt="Discord hỗ trợ" />
 </a>
 &nbsp;
-<a href="https://gta6vietnam.com/donate">
+<a href="https://gta6vietnam.com/launcher/#support">
   <img src="https://img.shields.io/badge/❤️%20ỦNG%20HỘ%20DỰ%20ÁN-Donate-ff5e96?style=for-the-badge&labelColor=1b112f" height="36" alt="Ủng hộ dự án" />
 </a>
 
@@ -84,7 +84,7 @@
     <td width="50%" valign="top">
       <h3>🚀 Tự động cập nhật &amp; Đa ngôn ngữ (i18n)</h3>
       <ul>
-        <li>Tự động kiểm tra bản phát hành mới từ <code>steammod666-ux/a7-clauncher</code>, xác thực <strong>SHA-256</strong> trước khi cài đặt.</li>
+        <li>Tự động kiểm tra bản phát hành mới và xác thực toàn vẹn gói cập nhật trước khi cài đặt.</li>
         <li>Tự cập nhật tại chỗ và khởi động lại sạch sẽ, hỗ trợ cơ chế nâng cấp bắt buộc khi phiên bản cũ ngừng hỗ trợ.</li>
         <li>Chuyển đổi tức thì <strong>Tiếng Việt / English</strong> cho cả cửa sổ ứng dụng lẫn menu khay hệ thống.</li>
       </ul>
@@ -127,9 +127,9 @@ A7 City Launcher cho phép chuyển đổi nhanh giữa nhiều bản port và h
 
 | Bản Port | Phiên bản / Loại | Nền tảng GPU / Ghi chú | Cách thiết lập trong A7 City |
 | :--- | :---: | :--- | :--- |
-| **VODKA** | `0.7.0` | **RTX / Direct3D 12 + SDL3** — Hỗ trợ chỉnh Đồ họa &amp; Điều khiển trực tiếp | Cài đặt tự động có kiểm tra SHA-256 hoặc dùng offline |
-| **LarpCity (NVIDIA)** | `1.3.1` | Tối ưu cho **GPU NVIDIA** (gói FULL) | Cài đặt tự động có kiểm tra SHA-256 |
-| **LarpCity (AMD)** | `1.3.1` | Tối ưu cho **GPU AMD** (gói FULL) | Cài đặt tự động có kiểm tra SHA-256 |
+| **VODKA** | `0.7.0` | **RTX / Direct3D 12 + SDL3** — Hỗ trợ chỉnh Đồ họa &amp; Điều khiển trực tiếp | Cài đặt tự động hoặc dùng offline |
+| **LarpCity (NVIDIA)** | `1.3.1` | Tối ưu cho **GPU NVIDIA** (gói FULL) | Cài đặt tự động nhanh chóng |
+| **LarpCity (AMD)** | `1.3.1` | Tối ưu cho **GPU AMD** (gói FULL) | Cài đặt tự động nhanh chóng |
 | **VoxMod** | `EXE cục bộ` | Dành cho người dùng có sẵn thư mục Vodka/Larp trên máy | Chọn trực tiếp `vodka.exe` / `larp.exe` |
 | **Darner** | `EXE thử nghiệm` | Khởi chạy trực tiếp với thư mục làm việc là thư mục game | Chọn `darner.exe`, cấu hình riêng trong Darner |
 
@@ -179,15 +179,9 @@ A7 City Launcher cho phép chuyển đổi nhanh giữa nhiều bản port và h
 
 ## 🧭 Hướng dẫn nhanh (3 bước)
 
-1. **Tải `A7City.exe`** tại trang [Releases mới nhất](https://github.com/steammod666-ux/a7-clauncher/releases/latest) và đặt vào một thư mục riêng (ví dụ `D:\A7City\A7City.exe`).
-2. Mở **A7 City** → vào **Cài đặt → Thư mục game** để chọn thư mục game đã có sẵn trên máy của bạn.
-3. Vào **Bản port** → chọn **VODKA 0.7.0** (hoặc bản port mong muốn) + hồ sơ **Series S / Series X** → quay lại **Trang chủ** và bấm **Chơi ngay**!
-
-### 🔐 Kiểm tra tính toàn vẹn tệp tải về (SHA-256)
-
-```powershell
-Get-FileHash .\A7City.exe -Algorithm SHA256
-```
+1. **Tải `A7City.exe`** tại trang [gta6vietnam.com/launcher](https://gta6vietnam.com/launcher/) hoặc [Releases mới nhất](https://github.com/steammod666-ux/a7-clauncher/releases/latest) và đặt vào một thư mục riêng (ví dụ `D:\A7City\A7City.exe`).
+2. Mở **A7 City** → vào **Cài đặt → Thư mục game** để chọn thư mục game đã có sẵn trên máy của bạn hoặc tải dữ liệu tốc độ cao trong mục **Tải dữ liệu**.
+3. Vào **Bản port** → chọn **VODKA 0.7.0** (hoặc bản port mong muốn) + bật **Việt Hóa v2.0.0** → quay lại **Trang chủ** và bấm **Chơi ngay**!
 
 ---
 
@@ -196,7 +190,7 @@ Get-FileHash .\A7City.exe -Algorithm SHA256
 <details>
 <summary><strong>1. Windows SmartScreen cảnh báo khi mở A7City.exe lần đầu?</strong></summary>
 <br />
-Ứng dụng là phần mềm cộng đồng chưa mua chứng chỉ ký số thương mại nên Windows có thể hiển thị hộp thoại bảo vệ. Bạn hãy đối chiếu mã <code>SHA-256</code> trong <code>SHA256SUMS.txt</code> của trang Release trước khi chọn <em>More info → Run anyway</em>.
+Ứng dụng là phần mềm cộng đồng nên Windows có thể hiển thị hộp thoại bảo vệ ở lần chạy đầu tiên. Hãy tải đúng tệp từ trang <a href="https://gta6vietnam.com/launcher/">gta6vietnam.com/launcher</a> trước khi chọn <em>More info → Run anyway</em>.
 </details>
 
 <details>
@@ -222,7 +216,7 @@ Không. Launcher chạy hoàn toàn bằng tài khoản Windows thường và l�
 [![Bản đồ](https://img.shields.io/badge/Bản%20đồ-Leonida%20Map-5eead4?style=for-the-badge&labelColor=1b112f)](https://gta6vietnam.com/map/)
 [![Facebook](https://img.shields.io/badge/Nhóm%20Facebook-GTA%20Việt%20Nam-1877F2?style=for-the-badge&labelColor=1b112f&logo=facebook&logoColor=white)](https://www.facebook.com/share/g/1Gu32Ewt8a/)
 [![Discord](https://img.shields.io/badge/Discord-A7%20City-5865F2?style=for-the-badge&labelColor=1b112f&logo=discord&logoColor=white)](https://discord.gg/a7city)
-[![Donate](https://img.shields.io/badge/Ủng%20hộ-Donate-ff5e96?style=for-the-badge&labelColor=1b112f)](https://gta6vietnam.com/donate)
+[![Donate](https://img.shields.io/badge/Ủng%20hộ-Donate-ff5e96?style=for-the-badge&labelColor=1b112f)](https://gta6vietnam.com/launcher/#support)
 
 </div>
 
