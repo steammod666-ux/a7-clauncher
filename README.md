@@ -23,9 +23,11 @@
 
 <br />
 
-<a href="https://github.com/steammod666-ux/a7-clauncher/releases/latest/download/A7City.exe">
-  <img src="assets/download-cta.svg" alt="Tải ngay A7City.exe" width="400" />
+<a href="https://github.com/steammod666-ux/a7-clauncher/releases/latest/download/A7City-Setup.exe">
+  <img src="assets/download-cta.svg" alt="Tải bộ cài đặt A7City-Setup.exe" width="400" />
 </a>
+<br />
+<sub>Hoặc dùng <a href="https://github.com/steammod666-ux/a7-clauncher/releases/latest/download/A7City.exe"><code>A7City.exe</code> (Bản Portable)</a> nếu không cần trình cài đặt</sub>
 
 <br /><br />
 
