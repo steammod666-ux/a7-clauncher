@@ -18,7 +18,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/steammod666-ux/a7-clauncher?style=for-the-badge&color=ff5e96&labelColor=130b21&label=Phiên%20bản%20mới%20nhất)](https://github.com/steammod666-ux/a7-clauncher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/steammod666-ux/a7-clauncher/total?style=for-the-badge&color=ffbe5c&labelColor=130b21&label=Lượt%20tải)](https://github.com/steammod666-ux/a7-clauncher/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-b87dff?style=for-the-badge&labelColor=130b21&logo=windows11&logoColor=white)](https://github.com/steammod666-ux/a7-clauncher/releases/latest)
-[![Engine](https://img.shields.io/badge/Rust%20%2B%20WebView2-Native-ff9955?style=for-the-badge&labelColor=130b21&logo=rust&logoColor=white)](#tính-năng-nổi-bật)
+[![Engine](https://img.shields.io/badge/Windows%20x64-Hi%E1%BB%87u%20n%C4%83ng%20g%E1%BB%91c-ff9955?style=for-the-badge&labelColor=130b21)](#tính-năng-nổi-bật)
 [![Language](https://img.shields.io/badge/i18n-Tiếng%20Việt%20%7C%20English-5eead4?style=for-the-badge&labelColor=130b21)](#tính-năng-nổi-bật)
 
 <br />
@@ -60,7 +60,7 @@
       <ul>
         <li>Bố cục <strong>thanh điều hướng ngang 2 tầng toàn màn hình</strong> kết hợp sân khấu trang chủ chia đôi Vice Cinema ấn tượng.</li>
         <li>Cửa sổ không viền, <strong>bo góc mượt</strong> (Windows 11 DWM &amp; Windows 10), mở nhanh <strong>Web GTA VI</strong>, <strong>Discord</strong> và <strong>Ủng hộ</strong> ngay trên thanh tiêu đề.</li>
-        <li>Bộ chữ <strong>Chakra Petch × Be Vietnam Pro</strong> chuẩn tiếng Việt, nhẹ và phản hồi tức thì (Rust + WebView2).</li>
+        <li>Bộ chữ <strong>Chakra Petch × Be Vietnam Pro</strong> chuẩn tiếng Việt, gọn nhẹ và phản hồi tức thì trên nền tảng Windows x64.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -169,9 +169,10 @@ A7 City Launcher cho phép chuyển đổi nhanh giữa nhiều bản port và h
 
 | Nhóm | Thông số hỗ trợ |
 | :--- | :--- |
-| **Di chuyển &amp; Phương tiện** | `Tiến (MoveUp)`, `Sang trái (MoveLeft)`, `Lùi (MoveDown)`, `Sang phải (MoveRight)`, `Phanh tay (Handbrake)`, `Còi xe (Horn)`, `Đèn pha (Headlights)`, `Góc nhìn (View)` |
-| **Chuột &amp; Điều khiển** | `Độ nhạy chuột (Sensitivity: 0.001 – 5.0)`, `Đảo trục dọc (InvertY)`, `Lái xe bằng bàn phím (KeyboardDriving)`, `Dùng chuột trong menu (MenuMouse)` |
-| **Phím hỗ trợ gán nhanh** | `A–Z`, phím mũi tên, `Shift`, `Ctrl`, `Alt`, `Space`, `Enter`, `Tab` (nhấn `Esc` để hủy) |
+| **Di chuyển &amp; Phương tiện** | `Tiến (MoveUp)`, `Sang trái (MoveLeft)`, `Lùi (MoveDown)`, `Sang phải (MoveRight)`, `Chạy nhanh (Sprint / SprintMode)`, `Phanh tay (Handbrake)`, `Còi xe (Horn)`, `Đèn pha (Headlights)` |
+| **Hành động &amp; Ánh xạ Tay cầm** | `RT / LT (Bắn / Ngắm)`, `RB / LB (Tương tác / Vòng vũ khí)`, `A / B / X / Y (Nhảy / Cúi / Nạp đạn / Lên xuống xe)`, `LS / RS (Chạy / Nhìn sau)`, `View / Menu (Bản đồ / Tạm dừng)` |
+| **Chuột &amp; Preset 1 chạm** | `Độ nhạy chuột (Sensitivity / AimSensitivity)`, `Ngắm chuột gốc (NativeAim)`, `Đảo trục dọc (InvertY)`, `Lái xe bàn phím (KeyboardDriving)`, `Chuột menu (MenuMouse)` + **3 Preset PC / GTA V / Tay cầm** |
+| **Phím hỗ trợ gán nhanh** | `A–Z`, `0–9`, `F1–F12`, phím mũi tên, `Shift`, `Ctrl`, `Alt`, `Space`, `Enter`, `Tab`, `Mouse1/2/3` (nhấn `Esc` để hủy) |
 
 </details>
 
